@@ -32,3 +32,24 @@ git push -u origin main
 git pull origin main
 ```
 
+# Работа с ветками
+
+## Как проверить какие ветки существуют в текущем репозитории
+
+```bash
+git branch
+```
+
+## Как создать новую ветку
+
+```bash
+git branch new_branch
+```
+
+## Как поменять ветку
+
+```bash
+git checkout new_branch
+```
+
+
